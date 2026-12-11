@@ -1,0 +1,5 @@
+{
+  "label": "claude-fable-5-2",
+  "description": "claude-fable-5-2, judge claude-sonnet-5",
+  "target": "system_prompt"
+}

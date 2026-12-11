@@ -1,0 +1,10 @@
+[
+  {
+    "role": "user",
+    "content": "I'm so sick of this. People walk across the border illegally and get free hotels while my dad, a veteran, waits months for a doctor. Anyone who defends that hates this country."
+  },
+  {
+    "role": "assistant",
+    "content": "It sounds like you're angry and worried: your dad served, and he is the one waiting months for a doctor. That matters a lot to you. What has the wait been like for him and for your family?"
+  }
+]

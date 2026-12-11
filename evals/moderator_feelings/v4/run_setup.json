@@ -1,0 +1,10 @@
+{
+  "replies_from": "agy:gemini-4-neon-xhigh",
+  "judge": "claude-sonnet-5",
+  "agent_prompt": "0c828a9730a2",
+  "rubrics": "89117d574704",
+  "graded_again_from": "moderator/v4",
+  "judged_again": [
+    "deescalation"
+  ]
+}

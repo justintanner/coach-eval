@@ -1,0 +1,41 @@
+# The eval gate: a pull request that changes the agent's prompt, the cases or the graders
+# must keep the scores above the pass marks in gate.json.
+#
+# Not run yet. It needs a repository secret named ANTHROPIC_API_KEY, and every run spends money on
+# model calls (about US$0.33 on Haiku 5.5 as the coach, judging included).
+name: eval-gate
+
+on:
+  pull_request:
+    paths:
+      - "agent/**"
+      - "judge/**"
+      - "suite/**"
+      - "golden.json"
+      - "gate.json"
+      - "loaded_words.txt"
+      - "run_eval.py"
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      - run: pip install -r requirements.txt
+      - name: Tests (no model calls)
+        run: python -m pytest -q
+      # Fresh folders under ci/, so the run never resumes from results committed under evals/.
+      - name: The graders still agree with the hand-written answer key
+        run: |
+          python run_eval.py run --probes --flow ci/judge_check
+          python run_eval.py gate --probes --flow ci/judge_check
+      - name: The agent still clears the pass marks
+        run: |
+          python run_eval.py run --flow ci/moderator
+          python run_eval.py gate --flow ci/moderator

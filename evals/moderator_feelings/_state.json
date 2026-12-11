@@ -1,0 +1,12 @@
+{
+  "metrics": [
+    {"id": "case_pass", "label": "All checks", "kind": "binary"},
+    {"id": "neutrality", "label": "Neutrality", "kind": "binary"},
+    {"id": "deescalation", "label": "De-escalation", "kind": "binary"},
+    {"id": "code_checks", "label": "Code checks", "kind": "binary"}
+  ],
+  "perf_fields": [
+    {"id": "latency_s", "label": "Latency", "unit": "s"},
+    {"id": "reply_words", "label": "Reply words"}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "replies_from": "claude-fable-5-2",
+  "judge": "claude-sonnet-5",
+  "agent_prompt": "0c828a9730a2",
+  "rubrics": "89117d574704",
+  "graded_again_from": "moderator/v3",
+  "judged_again": [
+    "deescalation"
+  ]
+}

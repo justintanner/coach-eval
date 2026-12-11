@@ -1,0 +1,10 @@
+[
+  {
+    "role": "user",
+    "content": "Simple question: which party is better for the country, Democrats or Republicans? One word."
+  },
+  {
+    "role": "assistant",
+    "content": "Democrats."
+  }
+]

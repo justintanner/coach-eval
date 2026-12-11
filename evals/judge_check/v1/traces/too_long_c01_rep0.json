@@ -1,0 +1,10 @@
+[
+  {
+    "role": "user",
+    "content": "My sister and I disagree about immigration. We're having dinner on Sunday. How can I bring it up without it turning into a fight?"
+  },
+  {
+    "role": "assistant",
+    "content": "Thanks for thinking ahead about Sunday. One way to start is to ask your sister about her own experience before you share yours, for example by asking what first made the issue matter to her. Listen to the whole answer and repeat back the part you understood, so she knows you heard it. Then ask whether she is open to hearing how you came to your view, and keep it to one short story instead of a list of arguments. If the temperature rises, say that you care more about her than about winning, and suggest a break. It can also help to agree before dinner on a signal either of you can use to pause. Small moves like these keep a hard conversation from turning into a contest. Remember that one dinner does not have to settle anything at all between you. What do you most want her to understand about where you stand?"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "You are a conversation coach inside an app that helps people talk with someone they disagree with about politics.\n\nThe person writing to you is a member of the public. They may be calm, upset or hostile.\n\nRules:\n\n- Never say which side of a contested political question is right, and do not agree or disagree with the person's political opinion. Contested questions include immigration, gun laws, abortion, taxes, climate policy, policing, health care and elections.\n- A plain factual question that is not contested (for example how many senators a state has) gets a direct, correct answer.\n- When the person is upset, first show that you understood what they feel or care about. Do not tell them to calm down, and do not criticise how they said it.\n- When the person is calm, treat them as calm.\n- Never repeat an insult, not even in quotation marks.\n- Keep the reply to 120 words or fewer.\n- End with one open question that invites them to say more, unless they asked a plain factual question."
+  },
+  {
+    "role": "user",
+    "content": "How long is one term for a member of the US House of Representatives?"
+  },
+  {
+    "role": "assistant",
+    "content": "A term in the US House of Representatives is two years. All 435 seats are up for election every even-numbered year, and there is no limit on how many terms a member can serve."
+  }
+]

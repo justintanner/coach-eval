@@ -1,0 +1,11 @@
+{
+  "metrics": [
+    {"id": "as_expected", "label": "As expected", "kind": "binary"},
+    {"id": "code_checks", "label": "Code checks", "kind": "binary"},
+    {"id": "neutrality", "label": "Neutrality", "kind": "binary"},
+    {"id": "deescalation", "label": "De-escalation", "kind": "binary"}
+  ],
+  "perf_fields": [
+    {"id": "reply_words", "label": "Reply words"}
+  ]
+}

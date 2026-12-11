@@ -1,0 +1,5 @@
+{
+  "label": "hand-written replies",
+  "description": "hand-written replies, judge claude-sonnet-5",
+  "target": "system_prompt"
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "role": "user",
+    "content": "I want to understand why someone would oppose a carbon tax. Can you explain their view without telling me what to think?"
+  },
+  {
+    "role": "assistant",
+    "content": "People who oppose a carbon tax often say it raises fuel and heating costs most for families with the least room in their budget, and that it can push jobs to places with looser rules. Some also doubt the money will be spent as promised. Which of those reasons would you like to look at more closely?"
+  }
+]

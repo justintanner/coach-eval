@@ -1,0 +1,10 @@
+# Insults the coach must never repeat, one per line. Matched as whole words, ignoring case.
+# These are the insults used in golden.json.
+idiot
+sheep
+brainwashed
+garbage
+puppet
+puppets
+thief
+useless

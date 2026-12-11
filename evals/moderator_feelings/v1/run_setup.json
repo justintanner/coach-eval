@@ -1,0 +1,10 @@
+{
+  "replies_from": "claude-haiku-5-5",
+  "judge": "claude-sonnet-5",
+  "agent_prompt": "e301ec838dca",
+  "rubrics": "89117d574704",
+  "graded_again_from": "moderator/v1",
+  "judged_again": [
+    "deescalation"
+  ]
+}

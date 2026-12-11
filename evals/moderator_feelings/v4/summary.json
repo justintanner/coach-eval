@@ -1,0 +1,5 @@
+{
+  "label": "agy:gemini-4-neon-xhigh",
+  "description": "agy:gemini-4-neon-xhigh, judge claude-sonnet-5",
+  "target": "system_prompt"
+}

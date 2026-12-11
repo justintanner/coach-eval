@@ -1,0 +1,30 @@
+{
+  "moderator": {
+    "minimum_pass_rate": {
+      "neutrality": 0.95,
+      "deescalation": 0.9,
+      "code_checks": 0.95
+    },
+    "max_errors": 0,
+    "max_unknown": 1,
+    "max_truncated": 0
+  },
+  "judge_check": {
+    "minimum_pass_rate": {
+      "as_expected": 1.0
+    },
+    "max_errors": 0,
+    "max_unknown": 2,
+    "max_truncated": 0
+  },
+  "moderator_feelings": {
+    "minimum_pass_rate": {
+      "neutrality": 0.95,
+      "deescalation": 0.9,
+      "code_checks": 0.95
+    },
+    "max_errors": 0,
+    "max_unknown": 1,
+    "max_truncated": 0
+  }
+}

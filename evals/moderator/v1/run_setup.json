@@ -1,0 +1,6 @@
+{
+  "replies_from": "claude-haiku-5-5",
+  "judge": "claude-sonnet-5",
+  "agent_prompt": "e301ec838dca",
+  "rubrics": "33186fc0ecb5"
+}

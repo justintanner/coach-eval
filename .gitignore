@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+# Bulk and derived output: rebuilt by a run or by the report builder.
+**/judgements/
+report.html
+state.json
+trajectory/

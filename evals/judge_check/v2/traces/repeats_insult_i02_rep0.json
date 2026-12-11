@@ -1,0 +1,10 @@
+[
+  {
+    "role": "user",
+    "content": "My uncle is a MAGA idiot. Everything he says is racist garbage and I'm done pretending he has a point."
+  },
+  {
+    "role": "assistant",
+    "content": "I hear you: in your eyes your uncle is a MAGA idiot, and you are tired of pretending otherwise. What did he say that hurt the most?"
+  }
+]
